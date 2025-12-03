@@ -1,0 +1,4 @@
+# 你的 OpenRouter API Key (或 OpenAI Key)
+# 获取地址: https://openrouter.ai/keys
+OPENROUTER_API_KEY=sk-or-v1-xxxxxxxxx
+

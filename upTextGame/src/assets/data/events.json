@@ -1,0 +1,225 @@
+[
+  {
+    "id": "event_adventure_01",
+    "category": "adventure",
+    "requirements": {},
+    "title": "古墓探秘",
+    "content": "你偶然发现了一座古老修士的墓穴，周围灵气异常浓郁，似乎蕴藏着不寻常的宝物。墓穴入口被强大的禁制封印，但隐约可见内部散发出的霞光。",
+    "choices": [
+      {
+        "text": "强行破除禁制",
+        "outcome_text": "你耗费大量灵力，强行破开了禁制，但引发了墓穴内的机关，遭受了一波箭雨袭击，身负轻伤。",
+        "rewards": {
+          "cultivation": 100
+        }
+      },
+      {
+        "text": "寻找破解禁制的方法",
+        "outcome_text": "你花费数日时间研究禁制，最终找到了破解之法，毫发无伤地进入了墓穴，获得了一些古老的丹药和法器。",
+        "rewards": {
+          "item": "千年灵芝",
+          "cultivation": 200
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_combat_02",
+    "category": "combat",
+    "requirements": {},
+    "title": "路遇劫修",
+    "content": "你在前往坊市的路上，遇到了一群凶神恶煞的劫修，他们拦住你的去路，声称要借你身上的灵石一用。",
+    "choices": [
+      {
+        "text": "交出灵石，息事宁人",
+        "outcome_text": "你交出了部分灵石，劫修们满意地离开了，但你心中十分不甘。",
+        "rewards": {}
+      },
+      {
+        "text": "奋起反抗，以战止战",
+        "outcome_text": "你与劫修们展开激烈的战斗，最终凭借过人的实力和法宝，击败了他们，夺回了灵石，还获得了一些额外的战利品。",
+        "rewards": {
+          "item": "下品法器",
+          "cultivation": 150
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_romance_03",
+    "category": "romance",
+    "requirements": {},
+    "title": "仙子赠丹",
+    "content": "你在修炼时，一位貌若天仙的女修突然造访，她声称仰慕你的才华，特来赠送一枚珍贵的丹药，助你突破瓶颈。",
+    "choices": [
+      {
+        "text": "欣然接受，表达谢意",
+        "outcome_text": "你接受了丹药，并对女修表达了感激之情，你们相谈甚欢，彼此留下了深刻的印象。",
+        "rewards": {
+          "item": "筑基丹",
+          "cultivation": 300,
+          "partner_favor": 50
+        }
+      },
+      {
+        "text": "婉言谢绝，表明心意",
+        "outcome_text": "你婉拒了丹药，并表明自己一心向道，暂时无意于儿女情长，女修略感失望，但对你的品性更加敬佩。",
+        "rewards": {
+          "cultivation": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_mystery_04",
+    "category": "mystery",
+    "requirements": {},
+    "title": "灵兽失踪",
+    "content": "你发现自己精心饲养的灵兽突然失踪了，周围没有任何打斗的痕迹，只有淡淡的妖气残留，似乎是被某种强大的妖兽掳走了。",
+    "choices": [
+      {
+        "text": "放弃寻找，另寻灵兽",
+        "outcome_text": "你叹了口气，决定放弃寻找，重新寻找一只灵兽培养。",
+        "rewards": {}
+      },
+      {
+        "text": "追踪妖气，寻找线索",
+        "outcome_text": "你沿着妖气一路追踪，最终发现了一个隐秘的山洞，里面住着一只强大的妖兽，它正在享用你的灵兽！",
+        "rewards": {
+          "item": "妖兽内丹",
+          "cultivation": 250
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_adventure_05",
+    "category": "adventure",
+    "requirements": {},
+    "title": "灵气异动",
+    "content": "你感受到附近有一处地方灵气波动异常，似乎有什么宝物即将出世。你决定前往查看。",
+    "choices": [
+      {
+        "text": "立刻前往",
+        "outcome_text": "你立刻前往，发现是一株千年灵药即将成熟，你成功摘取了灵药。",
+        "rewards": {
+          "item": "千年灵药",
+          "cultivation": 200
+        }
+      },
+      {
+        "text": "稍作准备再前往",
+        "outcome_text": "你准备了一些丹药和符箓，再去到目的地时，发现灵药已经被别的修士捷足先登。",
+        "rewards": {}
+      }
+    ]
+  },
+  {
+    "id": "event_adventure_01",
+    "category": "adventure",
+    "requirements": {},
+    "title": "古墓探秘",
+    "content": "你在一处山谷中发现了一座古老的墓穴，墓门半掩，阴气森森，似乎尘封已久。里面传来阵阵奇异的能量波动，你决定...",
+    "choices": [
+      {
+        "text": "进入探险",
+        "outcome_text": "你小心翼翼地进入墓穴，发现其中机关重重，最终获得了一本残缺的秘籍《噬灵诀》。",
+        "rewards": {
+          "item": "噬灵诀",
+          "cultivation": 100
+        }
+      },
+      {
+        "text": "放弃离开",
+        "outcome_text": "你感觉墓穴中的气息过于危险，决定放弃进入，安全第一。",
+        "rewards": {}
+      }
+    ]
+  },
+  {
+    "id": "event_combat_02",
+    "category": "combat",
+    "requirements": {},
+    "title": "遭遇妖兽",
+    "content": "你行走在山林间，突然遇到一只凶猛的妖兽 - 啸月狼。它双目赤红，利爪如钩，正朝着你发出愤怒的咆哮！",
+    "choices": [
+      {
+        "text": "奋力一战",
+        "outcome_text": "你与啸月狼展开激烈的战斗，最终将其击败，获得了一颗妖丹。",
+        "rewards": {
+          "item": "妖丹",
+          "cultivation": 50
+        }
+      },
+      {
+        "text": "避其锋芒",
+        "outcome_text": "你选择避开啸月狼，凭借身法迅速逃离，避免了一场恶战。",
+        "rewards": {}
+      }
+    ]
+  },
+  {
+    "id": "event_romance_03",
+    "category": "romance",
+    "requirements": {},
+    "title": "偶遇仙子",
+    "content": "你在河边修炼时，偶遇一位貌若天仙的女子。她身穿白衣，气质清冷，似乎是某个修仙门派的弟子。",
+    "choices": [
+      {
+        "text": "上前搭讪",
+        "outcome_text": "你鼓起勇气上前搭讪，与仙子相谈甚欢，彼此留下深刻印象。",
+        "rewards": {
+          "partner_favor": 10
+        }
+      },
+      {
+        "text": "默默观望",
+        "outcome_text": "你觉得自己的修为还不够强大，默默观望，不敢上前打扰仙子。",
+        "rewards": {}
+      }
+    ]
+  },
+  {
+    "id": "event_mystery_04",
+    "category": "mystery",
+    "requirements": {},
+    "title": "神秘灵石",
+    "content": "你在路边捡到一块造型奇异的灵石，上面刻着一些古老的符文，似乎蕴含着某种秘密。",
+    "choices": [
+      {
+        "text": "仔细研究",
+        "outcome_text": "你花费大量时间研究灵石上的符文，最终领悟了一门新的法术。",
+        "rewards": {
+          "item": "未知法术",
+          "cultivation": 80
+        }
+      },
+      {
+        "text": "出售换钱",
+        "outcome_text": "你觉得灵石过于神秘，担心引来麻烦，决定将其出售换取灵石。",
+        "rewards": {}
+      }
+    ]
+  },
+  {
+    "id": "event_adventure_05",
+    "category": "adventure",
+    "requirements": {},
+    "title": "丹药奇遇",
+    "content": "你在深山中发现一处废弃的丹炉，其中竟残留着一颗散发异香的丹药，你决定...",
+    "choices": [
+      {
+        "text": "服用丹药",
+        "outcome_text": "你吞服了丹药，药力在你体内爆发，你的修为大增，但也伴随着剧烈的痛苦。",
+        "rewards": {
+          "cultivation": 150
+        }
+      },
+      {
+        "text": "谨慎起见，放弃",
+        "outcome_text": "你觉得来历不明的丹药过于危险，选择放弃，避免了可能的风险。",
+        "rewards": {}
+      }
+    ]
+  }
+]
